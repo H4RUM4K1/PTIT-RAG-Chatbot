@@ -1,0 +1,799 @@
+2025-05-03 11:12:05,099 - INFO - Đã tạo thư mục: pdf_crawl
+2025-05-03 11:12:05,100 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/dia-ly.html
+2025-05-03 11:12:05,440 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 11:12:05,440 - INFO - Tìm kiếm tất cả các liên kết PDF trên trang...
+2025-05-03 11:12:05,441 - WARNING - Không tìm thấy liên kết PDF nào trong trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/dia-ly.html
+2025-05-03 11:13:18,908 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/dia-ly.html
+2025-05-03 11:13:19,358 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 11:13:19,358 - INFO - Tìm kiếm tất cả các liên kết PDF trên trang...
+2025-05-03 11:13:19,376 - WARNING - Không tìm thấy liên kết PDF nào trong trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/dia-ly.html
+2025-05-03 11:14:09,294 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/dia-ly.html
+2025-05-03 11:14:09,634 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 11:14:09,634 - INFO - Tìm kiếm tất cả các liên kết PDF trên trang...
+2025-05-03 11:14:09,635 - WARNING - Không tìm thấy liên kết PDF nào trong trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/dia-ly.html
+2025-05-03 11:17:03,521 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 11:17:29,567 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/dia-ly.html
+2025-05-03 11:17:29,920 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 11:17:29,920 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 11:17:29,921 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/502.-dia-ly-tu-nhien-clc-final-qd-3543-scan.pdf
+2025-05-03 11:17:29,921 - INFO - Tìm thấy PDF trong iframe: Địa lý tự nhiên chất lượng cao - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/502.-dia-ly-tu-nhien-clc-final-qd-3543-scan.pdf
+2025-05-03 11:17:29,921 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/503.-khoa-hoc-thong-tin-dia-khong-gian-final-qd-3544-scan.pdf
+2025-05-03 11:17:29,921 - INFO - Tìm thấy PDF trong iframe: Khoa học thông tin địa không gian - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/503.-khoa-hoc-thong-tin-dia-khong-gian-final-qd-3544-scan.pdf
+2025-05-03 11:17:29,921 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/505.-quan-ly-phat-trien-do-thi-va-bat-dong-san-final-qd-3546-scan.pdf
+2025-05-03 11:17:29,921 - INFO - Tìm thấy PDF trong iframe: Quản lý phát triển đô thị và bất động sản - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/505.-quan-ly-phat-trien-do-thi-va-bat-dong-san-final-qd-3546-scan.pdf
+2025-05-03 11:17:29,922 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/501.-dia-ly-tu-nhien-chuan-final-qd-3542-scan.pdf
+2025-05-03 11:17:29,922 - INFO - Tìm thấy PDF trong iframe: Địa lý tự nhiên chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/501.-dia-ly-tu-nhien-chuan-final-qd-3542-scan.pdf
+2025-05-03 11:17:29,922 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/504.-quan-ly-dat-dai-final-qd-3545-scan.pdf
+2025-05-03 11:17:29,922 - INFO - Tìm thấy PDF trong iframe: Quản lý đất đai - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/504.-quan-ly-dat-dai-final-qd-3545-scan.pdf
+2025-05-03 11:18:41,301 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/vat-ly.html
+2025-05-03 11:18:41,621 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 11:18:41,621 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 11:18:41,622 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 11:18:41,622 - INFO - Tìm thấy PDF trong iframe: Vật lý học tài năng - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 11:18:41,622 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 11:18:41,622 - INFO - Tìm thấy PDF trong iframe: Vật lý học quốc tế - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 11:18:41,622 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 11:18:41,623 - INFO - Tìm thấy PDF trong iframe: Kĩ thuật điện tử và tin học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 11:18:41,623 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 11:18:41,623 - INFO - Tìm thấy PDF trong iframe: Vật lý học chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 11:18:41,623 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 11:18:41,623 - INFO - Tìm thấy PDF trong iframe: Công nghệ kỹ thuật hạt nhân - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 11:18:41,623 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 11:18:41,623 - INFO - Tìm thấy PDF trong iframe: Khoa học vật liệu - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 11:21:19,873 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/vat-ly.html
+2025-05-03 11:21:20,207 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 11:21:20,207 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 11:21:20,208 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 11:21:20,208 - INFO - Tìm thấy PDF trong iframe: Vật lý học tài năng - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 11:21:20,208 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 11:21:20,208 - INFO - Tìm thấy PDF trong iframe: Vật lý học quốc tế - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 11:21:20,208 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 11:21:20,208 - INFO - Tìm thấy PDF trong iframe: Kĩ thuật điện tử và tin học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 11:21:20,208 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 11:21:20,208 - INFO - Tìm thấy PDF trong iframe: Vật lý học chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 11:21:20,208 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 11:21:20,208 - INFO - Tìm thấy PDF trong iframe: Công nghệ kỹ thuật hạt nhân - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 11:21:20,208 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 11:21:20,208 - INFO - Tìm thấy PDF trong iframe: Khoa học vật liệu - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 11:28:40,266 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/vat-ly.html
+2025-05-03 11:28:40,653 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 11:28:40,653 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 11:28:40,653 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 11:28:40,653 - INFO - Tìm thấy PDF trong iframe: Vật lý học tài năng - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 11:28:40,653 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 11:28:40,653 - INFO - Tìm thấy PDF trong iframe: Vật lý học quốc tế - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 11:28:40,653 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 11:28:40,653 - INFO - Tìm thấy PDF trong iframe: Kĩ thuật điện tử và tin học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 11:28:40,653 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 11:28:40,653 - INFO - Tìm thấy PDF trong iframe: Vật lý học chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 11:28:40,653 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 11:28:40,653 - INFO - Tìm thấy PDF trong iframe: Công nghệ kỹ thuật hạt nhân - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 11:28:40,653 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 11:28:40,653 - INFO - Tìm thấy PDF trong iframe: Khoa học vật liệu - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 11:29:28,103 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/vat-ly.html
+2025-05-03 11:29:28,421 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 11:29:28,421 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 11:29:28,422 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 11:29:28,422 - INFO - Tìm thấy PDF trong iframe: Vật lý học tài năng - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 11:29:28,422 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 11:29:28,422 - INFO - Tìm thấy PDF trong iframe: Vật lý học quốc tế - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 11:29:28,422 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 11:29:28,423 - INFO - Tìm thấy PDF trong iframe: Kĩ thuật điện tử và tin học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 11:29:28,423 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 11:29:28,423 - INFO - Tìm thấy PDF trong iframe: Vật lý học chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 11:29:28,423 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 11:29:28,423 - INFO - Tìm thấy PDF trong iframe: Công nghệ kỹ thuật hạt nhân - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 11:29:28,423 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 11:29:28,423 - INFO - Tìm thấy PDF trong iframe: Khoa học vật liệu - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 11:31:11,774 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/vat-ly.html
+2025-05-03 11:31:12,211 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 11:31:12,212 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 11:31:12,212 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 11:31:12,212 - INFO - Tìm thấy PDF trong iframe: Vật lý học tài năng - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 11:31:12,213 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 11:31:12,213 - INFO - Tìm thấy PDF trong iframe: Vật lý học quốc tế - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 11:31:12,213 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 11:31:12,213 - INFO - Tìm thấy PDF trong iframe: Kĩ thuật điện tử và tin học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 11:31:12,213 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 11:31:12,213 - INFO - Tìm thấy PDF trong iframe: Vật lý học chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 11:31:12,213 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 11:31:12,213 - INFO - Tìm thấy PDF trong iframe: Công nghệ kỹ thuật hạt nhân - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 11:31:12,213 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 11:31:12,213 - INFO - Tìm thấy PDF trong iframe: Khoa học vật liệu - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 11:31:44,403 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/vat-ly.html
+2025-05-03 11:31:44,727 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 11:31:44,727 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 11:31:44,727 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 11:31:44,727 - INFO - Tìm thấy PDF trong iframe: Vật lý học tài năng - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 11:31:44,727 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 11:31:44,727 - INFO - Tìm thấy PDF trong iframe: Vật lý học quốc tế - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 11:31:44,728 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 11:31:44,728 - INFO - Tìm thấy PDF trong iframe: Kĩ thuật điện tử và tin học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 11:31:44,728 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 11:31:44,728 - INFO - Tìm thấy PDF trong iframe: Vật lý học chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 11:31:44,728 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 11:31:44,728 - INFO - Tìm thấy PDF trong iframe: Công nghệ kỹ thuật hạt nhân - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 11:31:44,728 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 11:31:44,728 - INFO - Tìm thấy PDF trong iframe: Khoa học vật liệu - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 11:32:22,424 - INFO - Đã tạo thư mục: data/pdf
+2025-05-03 11:32:22,425 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/vat-ly.html
+2025-05-03 11:32:22,863 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 11:32:22,863 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 11:32:22,863 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 11:32:22,864 - INFO - Tìm thấy PDF trong iframe: Vật lý học tài năng - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 11:32:22,864 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 11:32:22,864 - INFO - Tìm thấy PDF trong iframe: Vật lý học quốc tế - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 11:32:22,864 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 11:32:22,864 - INFO - Tìm thấy PDF trong iframe: Kĩ thuật điện tử và tin học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 11:32:22,864 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 11:32:22,864 - INFO - Tìm thấy PDF trong iframe: Vật lý học chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 11:32:22,864 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 11:32:22,864 - INFO - Tìm thấy PDF trong iframe: Công nghệ kỹ thuật hạt nhân - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 11:32:22,864 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 11:32:22,864 - INFO - Tìm thấy PDF trong iframe: Khoa học vật liệu - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 11:32:32,514 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/vat-ly.html
+2025-05-03 11:32:32,842 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 11:32:32,842 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 11:32:32,842 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 11:32:32,843 - INFO - Tìm thấy PDF trong iframe: Vật lý học tài năng - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 11:32:32,843 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 11:32:32,843 - INFO - Tìm thấy PDF trong iframe: Vật lý học quốc tế - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 11:32:32,843 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 11:32:32,843 - INFO - Tìm thấy PDF trong iframe: Kĩ thuật điện tử và tin học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 11:32:32,843 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 11:32:32,843 - INFO - Tìm thấy PDF trong iframe: Vật lý học chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 11:32:32,843 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 11:32:32,843 - INFO - Tìm thấy PDF trong iframe: Công nghệ kỹ thuật hạt nhân - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 11:32:32,843 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 11:32:32,843 - INFO - Tìm thấy PDF trong iframe: Khoa học vật liệu - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 11:35:10,051 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/vat-ly.html
+2025-05-03 11:35:10,391 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 11:35:10,391 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 11:35:10,392 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 11:35:10,392 - INFO - Tìm thấy PDF trong iframe: Vật lý học tài năng - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 11:35:10,392 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 11:35:10,392 - INFO - Tìm thấy PDF trong iframe: Vật lý học quốc tế - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 11:35:10,392 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 11:35:10,392 - INFO - Tìm thấy PDF trong iframe: Kĩ thuật điện tử và tin học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 11:35:10,392 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 11:35:10,393 - INFO - Tìm thấy PDF trong iframe: Vật lý học chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 11:35:10,393 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 11:35:10,393 - INFO - Tìm thấy PDF trong iframe: Công nghệ kỹ thuật hạt nhân - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 11:35:10,393 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 11:35:10,393 - INFO - Tìm thấy PDF trong iframe: Khoa học vật liệu - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 13:59:30,542 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/vat-ly.html
+2025-05-03 13:59:30,959 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 13:59:30,959 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 13:59:30,960 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 13:59:30,960 - INFO - Tìm thấy PDF trong iframe: Vật lý học tài năng - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 13:59:30,960 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 13:59:30,960 - INFO - Tìm thấy PDF trong iframe: Vật lý học quốc tế - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 13:59:30,960 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 13:59:30,960 - INFO - Tìm thấy PDF trong iframe: Kĩ thuật điện tử và tin học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 13:59:30,960 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 13:59:30,960 - INFO - Tìm thấy PDF trong iframe: Vật lý học chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 13:59:30,961 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 13:59:30,961 - INFO - Tìm thấy PDF trong iframe: Công nghệ kỹ thuật hạt nhân - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 13:59:30,961 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 13:59:30,961 - INFO - Tìm thấy PDF trong iframe: Khoa học vật liệu - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 13:59:54,445 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/vat-ly.html
+2025-05-03 13:59:54,778 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 13:59:54,778 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 13:59:54,779 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 13:59:54,779 - INFO - Tìm thấy PDF trong iframe: Vật lý học tài năng - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 13:59:54,779 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 13:59:54,779 - INFO - Tìm thấy PDF trong iframe: Vật lý học quốc tế - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 13:59:54,779 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 13:59:54,779 - INFO - Tìm thấy PDF trong iframe: Kĩ thuật điện tử và tin học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 13:59:54,779 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 13:59:54,779 - INFO - Tìm thấy PDF trong iframe: Vật lý học chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 13:59:54,779 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 13:59:54,780 - INFO - Tìm thấy PDF trong iframe: Công nghệ kỹ thuật hạt nhân - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 13:59:54,780 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 13:59:54,780 - INFO - Tìm thấy PDF trong iframe: Khoa học vật liệu - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 13:59:54,780 - INFO - [0/6] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 13:59:55,926 - ERROR - [0/6] Lỗi khi tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf: [Errno 2] No such file or directory: '../data/pdf/dao_tao/bac_dai_hoc/vat_ly/Vật_lý_học_tài_năng.pdf'
+2025-05-03 13:59:55,927 - INFO - Hoàn thành trang https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf! Đã tải 0/6 file PDF vào ../data/pdf
+2025-05-03 14:01:51,812 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/vat-ly.html
+2025-05-03 14:01:52,142 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 14:01:52,143 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 14:01:52,143 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 14:01:52,144 - INFO - Tìm thấy PDF trong iframe: Vật lý học tài năng - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 14:01:52,144 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 14:01:52,144 - INFO - Tìm thấy PDF trong iframe: Vật lý học quốc tế - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 14:01:52,144 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 14:01:52,144 - INFO - Tìm thấy PDF trong iframe: Kĩ thuật điện tử và tin học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 14:01:52,144 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 14:01:52,144 - INFO - Tìm thấy PDF trong iframe: Vật lý học chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 14:01:52,144 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 14:01:52,144 - INFO - Tìm thấy PDF trong iframe: Công nghệ kỹ thuật hạt nhân - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 14:01:52,144 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 14:01:52,144 - INFO - Tìm thấy PDF trong iframe: Khoa học vật liệu - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 14:01:52,144 - INFO - [0/6] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 14:01:54,351 - ERROR - [0/6] Lỗi khi tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf: [Errno 2] No such file or directory: '../data/pdf/dao_tao/bac_dai_hoc/vat_ly/Vật_lý_học_tài_năng.pdf'
+2025-05-03 14:01:54,351 - INFO - Hoàn thành trang https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf! Đã tải 0/6 file PDF vào ../data/pdf
+2025-05-03 14:02:36,927 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/vat-ly.html
+2025-05-03 14:02:37,258 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 14:02:37,259 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 14:02:37,259 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 14:02:37,260 - INFO - Tìm thấy PDF trong iframe: Vật lý học tài năng - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 14:02:37,260 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 14:02:37,260 - INFO - Tìm thấy PDF trong iframe: Vật lý học quốc tế - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 14:02:37,260 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 14:02:37,260 - INFO - Tìm thấy PDF trong iframe: Kĩ thuật điện tử và tin học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 14:02:37,260 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 14:02:37,260 - INFO - Tìm thấy PDF trong iframe: Vật lý học chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 14:02:37,260 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 14:02:37,260 - INFO - Tìm thấy PDF trong iframe: Công nghệ kỹ thuật hạt nhân - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 14:02:37,260 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 14:02:37,260 - INFO - Tìm thấy PDF trong iframe: Khoa học vật liệu - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 14:02:37,260 - INFO - [0/6] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 14:02:39,178 - ERROR - [0/6] Lỗi khi tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf: [Errno 2] No such file or directory: '../data/pdf/dao_tao/bac_dai_hoc/vat_ly/Vật_lý_học_tài_năng.pdf'
+2025-05-03 14:02:39,179 - INFO - Hoàn thành trang https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf! Đã tải 0/6 file PDF vào ../data/pdf
+2025-05-03 14:03:05,606 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/vat-ly.html
+2025-05-03 14:03:06,006 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 14:03:06,006 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 14:03:06,007 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 14:03:06,007 - INFO - Tìm thấy PDF trong iframe: Vật lý học tài năng - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 14:03:06,007 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 14:03:06,007 - INFO - Tìm thấy PDF trong iframe: Vật lý học quốc tế - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 14:03:06,007 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 14:03:06,008 - INFO - Tìm thấy PDF trong iframe: Kĩ thuật điện tử và tin học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 14:03:06,008 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 14:03:06,008 - INFO - Tìm thấy PDF trong iframe: Vật lý học chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 14:03:06,008 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 14:03:06,008 - INFO - Tìm thấy PDF trong iframe: Công nghệ kỹ thuật hạt nhân - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 14:03:06,008 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 14:03:06,008 - INFO - Tìm thấy PDF trong iframe: Khoa học vật liệu - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 14:03:06,008 - INFO - [0/6] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 14:03:07,729 - ERROR - [0/6] Lỗi khi tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf: [Errno 2] No such file or directory: '../data/pdf/dao_tao/bac_dai_hoc/vat_ly/Vật_lý_học_tài_năng.pdf'
+2025-05-03 14:03:07,730 - INFO - Hoàn thành trang https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf! Đã tải 0/6 file PDF vào ../data/pdf
+2025-05-03 14:04:29,934 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/vat-ly.html
+2025-05-03 14:04:30,277 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 14:04:30,277 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 14:04:30,278 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 14:04:30,278 - INFO - Tìm thấy PDF trong iframe: Vật lý học tài năng - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 14:04:30,278 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 14:04:30,278 - INFO - Tìm thấy PDF trong iframe: Vật lý học quốc tế - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 14:04:30,278 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 14:04:30,278 - INFO - Tìm thấy PDF trong iframe: Kĩ thuật điện tử và tin học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 14:04:30,278 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 14:04:30,278 - INFO - Tìm thấy PDF trong iframe: Vật lý học chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 14:04:30,278 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 14:04:30,279 - INFO - Tìm thấy PDF trong iframe: Công nghệ kỹ thuật hạt nhân - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 14:04:30,279 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 14:04:30,279 - INFO - Tìm thấy PDF trong iframe: Khoa học vật liệu - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 14:04:30,279 - INFO - [0/6] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 14:04:32,106 - ERROR - [0/6] Lỗi khi tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf: [Errno 2] No such file or directory: '../data/pdf/dao_tao/bac_dai_hoc/vat_ly/Vật_lý_học_tài_năng.pdf'
+2025-05-03 14:04:32,107 - INFO - Hoàn thành trang https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf! Đã tải 0/6 file PDF vào ../data/pdf
+2025-05-03 14:29:50,196 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/vat-ly.html
+2025-05-03 14:29:50,527 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 14:29:50,528 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 14:29:50,528 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 14:29:50,529 - INFO - Tìm thấy PDF trong iframe: Vật lý học tài năng - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 14:29:50,529 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 14:29:50,529 - INFO - Tìm thấy PDF trong iframe: Vật lý học quốc tế - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 14:29:50,529 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 14:29:50,529 - INFO - Tìm thấy PDF trong iframe: Kĩ thuật điện tử và tin học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 14:29:50,529 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 14:29:50,529 - INFO - Tìm thấy PDF trong iframe: Vật lý học chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 14:29:50,529 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 14:29:50,529 - INFO - Tìm thấy PDF trong iframe: Công nghệ kỹ thuật hạt nhân - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 14:29:50,529 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 14:29:50,529 - INFO - Tìm thấy PDF trong iframe: Khoa học vật liệu - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 14:29:50,530 - INFO - [0/6] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 14:29:56,086 - INFO - [0/6] Đã tải xuống: Vật_lý_học_tài_năng.pdf
+2025-05-03 14:29:57,092 - INFO - Hoàn thành trang https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf! Đã tải 1/6 file PDF vào ../data/pdf
+2025-05-03 14:50:25,344 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/vat-ly.html
+2025-05-03 14:50:25,703 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 14:50:25,703 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 14:50:25,704 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 14:50:25,704 - INFO - Tìm thấy PDF trong iframe: Vật lý học tài năng - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 14:50:25,704 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 14:50:25,704 - INFO - Tìm thấy PDF trong iframe: Vật lý học quốc tế - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 14:50:25,704 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 14:50:25,704 - INFO - Tìm thấy PDF trong iframe: Kĩ thuật điện tử và tin học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 14:50:25,704 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 14:50:25,705 - INFO - Tìm thấy PDF trong iframe: Vật lý học chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 14:50:25,705 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 14:50:25,705 - INFO - Tìm thấy PDF trong iframe: Công nghệ kỹ thuật hạt nhân - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 14:50:25,705 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 14:50:25,705 - INFO - Tìm thấy PDF trong iframe: Khoa học vật liệu - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 14:50:25,705 - INFO - [0/6] File đã tồn tại: Vật_lý_học_tài_năng.pdf
+2025-05-03 14:50:25,705 - INFO - [1/6] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 14:50:28,442 - INFO - [1/6] Đã tải xuống: Vật_lý_học_quốc_tế.pdf
+2025-05-03 14:50:29,444 - INFO - Hoàn thành trang https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf! Đã tải 2/6 file PDF vào ../data/pdf
+2025-05-03 14:53:38,563 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/vat-ly.html
+2025-05-03 14:53:38,932 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 14:53:38,932 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 14:53:38,932 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 14:53:38,932 - INFO - Tìm thấy PDF trong iframe: Vật lý học tài năng - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 14:53:38,932 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 14:53:38,932 - INFO - Tìm thấy PDF trong iframe: Vật lý học quốc tế - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 14:53:38,932 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 14:53:38,933 - INFO - Tìm thấy PDF trong iframe: Kĩ thuật điện tử và tin học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 14:53:38,933 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 14:53:38,933 - INFO - Tìm thấy PDF trong iframe: Vật lý học chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 14:53:38,933 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 14:53:38,933 - INFO - Tìm thấy PDF trong iframe: Công nghệ kỹ thuật hạt nhân - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 14:53:38,933 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 14:53:38,933 - INFO - Tìm thấy PDF trong iframe: Khoa học vật liệu - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 14:53:38,933 - INFO - [0/6] File đã tồn tại: Vật_lý_học_tài_năng.pdf
+2025-05-03 14:53:38,933 - INFO - [1/6] File đã tồn tại: Vật_lý_học_quốc_tế.pdf
+2025-05-03 14:53:38,933 - INFO - [2/6] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 14:53:41,145 - INFO - [2/6] Đã tải xuống: Kĩ_thuật_điện_tử_và_tin_học.pdf
+2025-05-03 14:53:42,147 - INFO - [3/6] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 14:53:43,626 - INFO - [3/6] Đã tải xuống: Vật_lý_học_chuẩn.pdf
+2025-05-03 14:53:44,632 - INFO - [4/6] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 14:53:47,839 - INFO - [4/6] Đã tải xuống: Công_nghệ_kỹ_thuật_hạt_nhân.pdf
+2025-05-03 14:53:48,844 - INFO - [5/6] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 14:53:52,645 - INFO - [5/6] Đã tải xuống: Khoa_học_vật_liệu.pdf
+2025-05-03 14:53:53,650 - INFO - Hoàn thành trang https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf! Đã tải 6/6 file PDF vào ../data/pdf
+2025-05-03 15:44:09,442 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/vat-ly.html
+2025-05-03 15:44:09,814 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 15:44:09,814 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 15:44:09,815 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 15:44:09,815 - INFO - Tìm thấy PDF trong iframe: Vật lý học tài năng - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 15:44:09,815 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 15:44:09,815 - INFO - Tìm thấy PDF trong iframe: Vật lý học quốc tế - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 15:44:09,815 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 15:44:09,815 - INFO - Tìm thấy PDF trong iframe: Kĩ thuật điện tử và tin học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 15:44:09,815 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 15:44:09,815 - INFO - Tìm thấy PDF trong iframe: Vật lý học chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 15:44:09,815 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 15:44:09,816 - INFO - Tìm thấy PDF trong iframe: Công nghệ kỹ thuật hạt nhân - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 15:44:09,816 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 15:44:09,816 - INFO - Tìm thấy PDF trong iframe: Khoa học vật liệu - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 15:44:09,816 - INFO - [1/6] File đã tồn tại: Vật_lý_học_tài_năng.pdf
+2025-05-03 15:44:09,816 - INFO - [2/6] File đã tồn tại: Vật_lý_học_quốc_tế.pdf
+2025-05-03 15:44:09,816 - INFO - [3/6] File đã tồn tại: Kĩ_thuật_điện_tử_và_tin_học.pdf
+2025-05-03 15:44:09,816 - INFO - [4/6] File đã tồn tại: Vật_lý_học_chuẩn.pdf
+2025-05-03 15:44:09,816 - INFO - [5/6] File đã tồn tại: Công_nghệ_kỹ_thuật_hạt_nhân.pdf
+2025-05-03 15:44:09,816 - INFO - [6/6] File đã tồn tại: Khoa_học_vật_liệu.pdf
+2025-05-03 15:44:09,816 - INFO - Hoàn thành trang https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf! Đã tải 6/6 file PDF vào ../data/pdf
+2025-05-03 15:44:09,817 - INFO - Tổng cộng đã tải xuống 6 file PDF từ 1 trang web
+2025-05-03 15:44:42,972 - INFO - Đã đọc 14 URL từ file ../data/hus_page_urls/dao_tao.txt
+2025-05-03 15:44:42,973 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/gioi-thieu-chung.html
+2025-05-03 15:44:42,973 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/dia-chat.html
+2025-05-03 15:44:42,973 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/dia-ly.html
+2025-05-03 15:44:43,269 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 15:44:43,269 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 15:44:43,270 - INFO - Hoàn thành trang https://hus.vnu.edu.vn/dao-tao/gioi-thieu-chung.html! Đã tải 0/0 file PDF vào ../data/pdf
+2025-05-03 15:44:43,271 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/khi-tuong-thuy-van-hai-duong-hoc.html
+2025-05-03 15:44:43,349 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 15:44:43,349 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 15:44:43,350 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/602.-dia-chat-clc-final-qd-3526-scan.pdf
+2025-05-03 15:44:43,350 - INFO - Tìm thấy PDF trong iframe: Địa chất chất lượng cao - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/602.-dia-chat-clc-final-qd-3526-scan.pdf
+2025-05-03 15:44:43,350 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/601.-dia-chat-chuan-final-qd-3525-scan.pdf
+2025-05-03 15:44:43,350 - INFO - Tìm thấy PDF trong iframe: Địa chất chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/601.-dia-chat-chuan-final-qd-3525-scan.pdf
+2025-05-03 15:44:43,350 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/603.-qltnmt-chuan-final-qd-3527-scan.pdf
+2025-05-03 15:44:43,350 - INFO - Tìm thấy PDF trong iframe: Quản lý Tài nguyên và Môi trường chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/603.-qltnmt-chuan-final-qd-3527-scan.pdf
+2025-05-03 15:44:43,350 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/604.-cn-quan-trac-va-giam-sat-final-qd-3528-scan.pdf
+2025-05-03 15:44:43,350 - INFO - Tìm thấy PDF trong iframe: Công nghệ Quan trắc và Giám sát Tài nguyên Môi trường - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/604.-cn-quan-trac-va-giam-sat-final-qd-3528-scan.pdf
+2025-05-03 15:44:43,351 - INFO - [1/4] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/602.-dia-chat-clc-final-qd-3526-scan.pdf
+2025-05-03 15:44:43,362 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 15:44:43,362 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 15:44:43,363 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/502.-dia-ly-tu-nhien-clc-final-qd-3543-scan.pdf
+2025-05-03 15:44:43,363 - INFO - Tìm thấy PDF trong iframe: Địa lý tự nhiên chất lượng cao - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/502.-dia-ly-tu-nhien-clc-final-qd-3543-scan.pdf
+2025-05-03 15:44:43,363 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/503.-khoa-hoc-thong-tin-dia-khong-gian-final-qd-3544-scan.pdf
+2025-05-03 15:44:43,363 - INFO - Tìm thấy PDF trong iframe: Khoa học thông tin địa không gian - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/503.-khoa-hoc-thong-tin-dia-khong-gian-final-qd-3544-scan.pdf
+2025-05-03 15:44:43,363 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/505.-quan-ly-phat-trien-do-thi-va-bat-dong-san-final-qd-3546-scan.pdf
+2025-05-03 15:44:43,363 - INFO - Tìm thấy PDF trong iframe: Quản lý phát triển đô thị và bất động sản - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/505.-quan-ly-phat-trien-do-thi-va-bat-dong-san-final-qd-3546-scan.pdf
+2025-05-03 15:44:43,363 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/501.-dia-ly-tu-nhien-chuan-final-qd-3542-scan.pdf
+2025-05-03 15:44:43,363 - INFO - Tìm thấy PDF trong iframe: Địa lý tự nhiên chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/501.-dia-ly-tu-nhien-chuan-final-qd-3542-scan.pdf
+2025-05-03 15:44:43,363 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/504.-quan-ly-dat-dai-final-qd-3545-scan.pdf
+2025-05-03 15:44:43,363 - INFO - Tìm thấy PDF trong iframe: Quản lý đất đai - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/504.-quan-ly-dat-dai-final-qd-3545-scan.pdf
+2025-05-03 15:44:43,363 - INFO - [1/5] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/502.-dia-ly-tu-nhien-clc-final-qd-3543-scan.pdf
+2025-05-03 15:44:43,612 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 15:44:43,613 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 15:44:43,613 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/705-tai-nguyen-va-moi-truong-nuoc-chuan-final-qd-3557-scan-final.pdf
+2025-05-03 15:44:43,613 - INFO - Tìm thấy PDF trong iframe: Tài nguyên và Môi trường nước chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/705-tai-nguyen-va-moi-truong-nuoc-chuan-final-qd-3557-scan-final.pdf
+2025-05-03 15:44:43,614 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/702-khi-tuong-va-khi-hau-hoc-clc-final-qd-3554-scan.pdf
+2025-05-03 15:44:43,614 - INFO - Tìm thấy PDF trong iframe: Khí tượng và khí hậu học chất lượng cao - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/702-khi-tuong-va-khi-hau-hoc-clc-final-qd-3554-scan.pdf
+2025-05-03 15:44:43,614 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/701-khi-tuong-va-khi-hau-hoc-chuan-final-qd-3553-scan.pdf
+2025-05-03 15:44:43,614 - INFO - Tìm thấy PDF trong iframe: Khí tượng và khí hậu học chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/701-khi-tuong-va-khi-hau-hoc-chuan-final-qd-3553-scan.pdf
+2025-05-03 15:44:43,614 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/703-hai-duong-hoc-chuan-final-qd-3555-scan.pdf
+2025-05-03 15:44:43,614 - INFO - Tìm thấy PDF trong iframe: Hải dương học chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/703-hai-duong-hoc-chuan-final-qd-3555-scan.pdf
+2025-05-03 15:44:43,614 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/704-hai-duong-hoc-clc-final-qd-3556-scan.pdf
+2025-05-03 15:44:43,614 - INFO - Tìm thấy PDF trong iframe: Hải dương học chất lượng cao - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/704-hai-duong-hoc-clc-final-qd-3556-scan.pdf
+2025-05-03 15:44:43,614 - INFO - [1/5] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/705-tai-nguyen-va-moi-truong-nuoc-chuan-final-qd-3557-scan-final.pdf
+2025-05-03 15:44:46,390 - INFO - [1/5] Đã tải xuống: Địa_lý_tự_nhiên_chất_lượng_cao.pdf
+2025-05-03 15:44:47,395 - INFO - [2/5] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/503.-khoa-hoc-thong-tin-dia-khong-gian-final-qd-3544-scan.pdf
+2025-05-03 15:44:47,611 - INFO - [1/4] Đã tải xuống: Địa_chất_chất_lượng_cao.pdf
+2025-05-03 15:44:48,617 - INFO - [2/4] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/601.-dia-chat-chuan-final-qd-3525-scan.pdf
+2025-05-03 15:44:48,815 - INFO - [1/5] Đã tải xuống: Tài_nguyên_và_Môi_trường_nước_chuẩn.pdf
+2025-05-03 15:44:49,161 - INFO - [2/5] Đã tải xuống: Khoa_học_thông_tin_địa_không_gian.pdf
+2025-05-03 15:44:49,833 - INFO - [2/5] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/702-khi-tuong-va-khi-hau-hoc-clc-final-qd-3554-scan.pdf
+2025-05-03 15:44:50,167 - INFO - [3/5] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/505.-quan-ly-phat-trien-do-thi-va-bat-dong-san-final-qd-3546-scan.pdf
+2025-05-03 15:44:52,081 - INFO - [2/5] Đã tải xuống: Khí_tượng_và_khí_hậu_học_chất_lượng_cao.pdf
+2025-05-03 15:44:53,083 - INFO - [3/5] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/701-khi-tuong-va-khi-hau-hoc-chuan-final-qd-3553-scan.pdf
+2025-05-03 15:44:53,632 - INFO - [2/4] Đã tải xuống: Địa_chất_chuẩn.pdf
+2025-05-03 15:44:54,635 - INFO - [3/4] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/603.-qltnmt-chuan-final-qd-3527-scan.pdf
+2025-05-03 15:44:54,934 - INFO - [3/5] Đã tải xuống: Khí_tượng_và_khí_hậu_học_chuẩn.pdf
+2025-05-03 15:44:55,939 - INFO - [4/5] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/703-hai-duong-hoc-chuan-final-qd-3555-scan.pdf
+2025-05-03 15:44:55,990 - INFO - [3/4] Đã tải xuống: Quản_lý_Tài_nguyên_và_Môi_trường_chuẩn.pdf
+2025-05-03 15:44:56,996 - INFO - [4/4] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/604.-cn-quan-trac-va-giam-sat-final-qd-3528-scan.pdf
+2025-05-03 15:44:57,340 - INFO - [4/5] Đã tải xuống: Hải_dương_học_chuẩn.pdf
+2025-05-03 15:44:58,346 - INFO - [5/5] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/704-hai-duong-hoc-clc-final-qd-3556-scan.pdf
+2025-05-03 15:44:58,815 - INFO - [3/5] Đã tải xuống: Quản_lý_phát_triển_đô_thị_và_bất_động_sản.pdf
+2025-05-03 15:44:59,764 - INFO - [4/4] Đã tải xuống: Công_nghệ_Quan_trắc_và_Giám_sát_Tài_nguyên_Môi_trường.pdf
+2025-05-03 15:44:59,821 - INFO - [4/5] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/501.-dia-ly-tu-nhien-chuan-final-qd-3542-scan.pdf
+2025-05-03 15:45:00,768 - INFO - Hoàn thành trang https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/604.-cn-quan-trac-va-giam-sat-final-qd-3528-scan.pdf! Đã tải 4/4 file PDF vào ../data/pdf
+2025-05-03 15:45:00,777 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/hoa-hoc.html
+2025-05-03 15:45:01,159 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 15:45:01,159 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 15:45:01,159 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/305-hoa-duoc-chuan-k68-qd-3541-scan.pdf
+2025-05-03 15:45:01,160 - INFO - Tìm thấy PDF trong iframe: Hóa dược chuẩn K68 - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/305-hoa-duoc-chuan-k68-qd-3541-scan.pdf
+2025-05-03 15:45:01,160 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/304-cong-nghe-ky-thuat-hoa-hoc-k68-qd3539-scan.pdf
+2025-05-03 15:45:01,160 - INFO - Tìm thấy PDF trong iframe: Công nghệ kỹ thuật hóa học K68 - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/304-cong-nghe-ky-thuat-hoa-hoc-k68-qd3539-scan.pdf
+2025-05-03 15:45:01,160 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/303-hoa-hoc---tai-nang-k67-68-qd3537-scan.pdf
+2025-05-03 15:45:01,160 - INFO - Tìm thấy PDF trong iframe: Hóa học tài năng K67, K68 - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/303-hoa-hoc---tai-nang-k67-68-qd3537-scan.pdf
+2025-05-03 15:45:01,160 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/301-hoa-hoc---chuan-k68-qd-3535-scan.pdf
+2025-05-03 15:45:01,160 - INFO - Tìm thấy PDF trong iframe: Hóa học chuẩn K68 - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/301-hoa-hoc---chuan-k68-qd-3535-scan.pdf
+2025-05-03 15:45:01,160 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/301-hoa-hoc---chuan-k67-qd-3534-scan.pdf
+2025-05-03 15:45:01,160 - INFO - Tìm thấy PDF trong iframe: Hóa học chuẩn K67 - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/301-hoa-hoc---chuan-k67-qd-3534-scan.pdf
+2025-05-03 15:45:01,160 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/304-cong-nghe-ky-thuat-hoa-hoc-clc-k67-qd3538-scan.pdf
+2025-05-03 15:45:01,160 - INFO - Tìm thấy PDF trong iframe: Công nghệ kỹ thuật hóa học chất lượng cao - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/304-cong-nghe-ky-thuat-hoa-hoc-clc-k67-qd3538-scan.pdf
+2025-05-03 15:45:01,160 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/302-hoa-hoc-tien-tien-k67-qd3536-scan.pdf
+2025-05-03 15:45:01,160 - INFO - Tìm thấy PDF trong iframe: Hóa học tiên tiến K67 - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/302-hoa-hoc-tien-tien-k67-qd3536-scan.pdf
+2025-05-03 15:45:01,160 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/305-hoa-duoc-chat-luong-cao-k67-qd-3540-scan.pdf
+2025-05-03 15:45:01,160 - INFO - Tìm thấy PDF trong iframe: Hóa dược chất lượng cao K67 - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/305-hoa-duoc-chat-luong-cao-k67-qd-3540-scan.pdf
+2025-05-03 15:45:01,161 - INFO - [1/8] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/305-hoa-duoc-chuan-k68-qd-3541-scan.pdf
+2025-05-03 15:45:01,249 - INFO - [4/5] Đã tải xuống: Địa_lý_tự_nhiên_chuẩn.pdf
+2025-05-03 15:45:01,414 - INFO - [5/5] Đã tải xuống: Hải_dương_học_chất_lượng_cao.pdf
+2025-05-03 15:45:02,255 - INFO - [5/5] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/504.-quan-ly-dat-dai-final-qd-3545-scan.pdf
+2025-05-03 15:45:02,419 - INFO - Hoàn thành trang https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/704-hai-duong-hoc-clc-final-qd-3556-scan.pdf! Đã tải 5/5 file PDF vào ../data/pdf
+2025-05-03 15:45:02,425 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/moi-truong.html
+2025-05-03 15:45:02,467 - INFO - [1/8] Đã tải xuống: Hóa_dược_chuẩn_K68.pdf
+2025-05-03 15:45:02,808 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 15:45:02,808 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 15:45:02,808 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/01/805.-moi-truong-suc-khoe-va-an-toan-final-qd-3533.pdf
+2025-05-03 15:45:02,808 - INFO - Tìm thấy PDF trong iframe: Môi trường, Sức khoẻ và An toàn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/01/805.-moi-truong-suc-khoe-va-an-toan-final-qd-3533.pdf
+2025-05-03 15:45:02,808 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/01/803.-khoa-hoc-moi-truong-chat-luong-cao-final-qd-3531.pdf
+2025-05-03 15:45:02,809 - INFO - Tìm thấy PDF trong iframe: Khoa học Môi trường chất lượng cao - https://hus.vnu.edu.vn/DATA/IMAGES/2024/01/803.-khoa-hoc-moi-truong-chat-luong-cao-final-qd-3531.pdf
+2025-05-03 15:45:02,809 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/01/801.-qd-3529-cong-nghe-ki-thuat-moi-truong-final.pdf
+2025-05-03 15:45:02,809 - INFO - Tìm thấy PDF trong iframe: Công nghệ kỹ thuật môi trường - https://hus.vnu.edu.vn/DATA/IMAGES/2024/01/801.-qd-3529-cong-nghe-ki-thuat-moi-truong-final.pdf
+2025-05-03 15:45:02,809 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/01/804.-khoa-hoc-va-cong-nghe-thuc-pham-final-qd-3532.pdf
+2025-05-03 15:45:02,809 - INFO - Tìm thấy PDF trong iframe: Khoa học và công nghệ thực phẩm - https://hus.vnu.edu.vn/DATA/IMAGES/2024/01/804.-khoa-hoc-va-cong-nghe-thuc-pham-final-qd-3532.pdf
+2025-05-03 15:45:02,809 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/01/802.-khoa-hoc-moi-truong-final-qd-3530.pdf
+2025-05-03 15:45:02,809 - INFO - Tìm thấy PDF trong iframe: Khoa học Môi trường - https://hus.vnu.edu.vn/DATA/IMAGES/2024/01/802.-khoa-hoc-moi-truong-final-qd-3530.pdf
+2025-05-03 15:45:02,809 - INFO - [1/5] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/01/805.-moi-truong-suc-khoe-va-an-toan-final-qd-3533.pdf
+2025-05-03 15:45:03,322 - INFO - [1/5] Đã tải xuống: Môi_trường,_Sức_khoẻ_và_An_toàn.pdf
+2025-05-03 15:45:03,473 - INFO - [2/8] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/304-cong-nghe-ky-thuat-hoa-hoc-k68-qd3539-scan.pdf
+2025-05-03 15:45:04,326 - INFO - [2/5] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/01/803.-khoa-hoc-moi-truong-chat-luong-cao-final-qd-3531.pdf
+2025-05-03 15:45:04,333 - INFO - [5/5] Đã tải xuống: Quản_lý_đất_đai.pdf
+2025-05-03 15:45:05,338 - INFO - Hoàn thành trang https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/504.-quan-ly-dat-dai-final-qd-3545-scan.pdf! Đã tải 5/5 file PDF vào ../data/pdf
+2025-05-03 15:45:05,346 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/sinh-hoc.html
+2025-05-03 15:45:05,496 - INFO - [2/8] Đã tải xuống: Công_nghệ_kỹ_thuật_hóa_học_K68.pdf
+2025-05-03 15:45:05,666 - INFO - [2/5] Đã tải xuống: Khoa_học_Môi_trường_chất_lượng_cao.pdf
+2025-05-03 15:45:05,705 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 15:45:05,705 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 15:45:05,705 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/401-sinh-hoc-chuan-k68-final-qd-3548.pdf
+2025-05-03 15:45:05,706 - INFO - Tìm thấy PDF trong iframe: Sinh học chuẩn K68 - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/401-sinh-hoc-chuan-k68-final-qd-3548.pdf
+2025-05-03 15:45:05,706 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/401-sinh-hoc-chuan-k67-final-qd-3547.pdf
+2025-05-03 15:45:05,706 - INFO - Tìm thấy PDF trong iframe: Sinh học chuẩn K67 - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/401-sinh-hoc-chuan-k67-final-qd-3547.pdf
+2025-05-03 15:45:05,706 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/403-cong-nghe-sinh-hoc-chuan-k68-final-qd-3551.pdf
+2025-05-03 15:45:05,706 - INFO - Tìm thấy PDF trong iframe: Công nghệ sinh học chuẩn K68 - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/403-cong-nghe-sinh-hoc-chuan-k68-final-qd-3551.pdf
+2025-05-03 15:45:05,706 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/403-cong-nghe-sinh-hoc-chat-luong-cao-k67-final-qd-3550.pdf
+2025-05-03 15:45:05,706 - INFO - Tìm thấy PDF trong iframe: Công nghệ sinh học chất lượng cao K67 - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/403-cong-nghe-sinh-hoc-chat-luong-cao-k67-final-qd-3550.pdf
+2025-05-03 15:45:05,706 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/402-sinh-hoc-tai-nang-final-qd-3549.pdf
+2025-05-03 15:45:05,706 - INFO - Tìm thấy PDF trong iframe: Sinh học tài năng - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/402-sinh-hoc-tai-nang-final-qd-3549.pdf
+2025-05-03 15:45:05,706 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/404-sinh-duoc-hoc-chuan-final-qd-3552.pdf
+2025-05-03 15:45:05,706 - INFO - Tìm thấy PDF trong iframe: Sinh dược học chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/404-sinh-duoc-hoc-chuan-final-qd-3552.pdf
+2025-05-03 15:45:05,706 - INFO - [1/6] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/401-sinh-hoc-chuan-k68-final-qd-3548.pdf
+2025-05-03 15:45:06,501 - INFO - [3/8] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/303-hoa-hoc---tai-nang-k67-68-qd3537-scan.pdf
+2025-05-03 15:45:06,670 - INFO - [3/5] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/01/801.-qd-3529-cong-nghe-ki-thuat-moi-truong-final.pdf
+2025-05-03 15:45:07,107 - INFO - [3/5] Đã tải xuống: Công_nghệ_kỹ_thuật_môi_trường.pdf
+2025-05-03 15:45:07,757 - INFO - [3/8] Đã tải xuống: Hóa_học_tài_năng_K67,_K68.pdf
+2025-05-03 15:45:07,988 - INFO - [1/6] Đã tải xuống: Sinh_học_chuẩn_K68.pdf
+2025-05-03 15:45:08,113 - INFO - [4/5] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/01/804.-khoa-hoc-va-cong-nghe-thuc-pham-final-qd-3532.pdf
+2025-05-03 15:45:08,500 - INFO - [4/5] Đã tải xuống: Khoa_học_và_công_nghệ_thực_phẩm.pdf
+2025-05-03 15:45:08,762 - INFO - [4/8] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/301-hoa-hoc---chuan-k68-qd-3535-scan.pdf
+2025-05-03 15:45:08,993 - INFO - [2/6] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/401-sinh-hoc-chuan-k67-final-qd-3547.pdf
+2025-05-03 15:45:09,517 - INFO - [5/5] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/01/802.-khoa-hoc-moi-truong-final-qd-3530.pdf
+2025-05-03 15:45:09,988 - INFO - [5/5] Đã tải xuống: Khoa_học_Môi_trường.pdf
+2025-05-03 15:45:10,460 - INFO - [2/6] Đã tải xuống: Sinh_học_chuẩn_K67.pdf
+2025-05-03 15:45:10,998 - INFO - Hoàn thành trang https://hus.vnu.edu.vn/DATA/IMAGES/2024/01/802.-khoa-hoc-moi-truong-final-qd-3530.pdf! Đã tải 5/5 file PDF vào ../data/pdf
+2025-05-03 15:45:11,003 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/toan-co-tin-hoc.html
+2025-05-03 15:45:11,148 - INFO - [4/8] Đã tải xuống: Hóa_học_chuẩn_K68.pdf
+2025-05-03 15:45:11,351 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 15:45:11,351 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 15:45:11,351 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/102.-toan-hoc-tai-nang-final-qd-3566-scan.pdf
+2025-05-03 15:45:11,352 - INFO - Tìm thấy PDF trong iframe: Toán học tài năng - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/102.-toan-hoc-tai-nang-final-qd-3566-scan.pdf
+2025-05-03 15:45:11,352 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/101.-toan-hoc-chuan-final-qd-3565-scan.pdf
+2025-05-03 15:45:11,352 - INFO - Tìm thấy PDF trong iframe: Toán học chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/101.-toan-hoc-chuan-final-qd-3565-scan.pdf
+2025-05-03 15:45:11,352 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/103.-toan-tin-chuan-final-qd-3567-scan.pdf
+2025-05-03 15:45:11,352 - INFO - Tìm thấy PDF trong iframe: Toán tin chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/103.-toan-tin-chuan-final-qd-3567-scan.pdf
+2025-05-03 15:45:11,352 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/105.-khoa-hoc-du-lieu-chuan-final-qd-3569-scan.pdf
+2025-05-03 15:45:11,352 - INFO - Tìm thấy PDF trong iframe: Khoa học dữ liệu chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/105.-khoa-hoc-du-lieu-chuan-final-qd-3569-scan.pdf
+2025-05-03 15:45:11,352 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/104.-khmttt-chuan-final-qd-3568-scan-final.pdf
+2025-05-03 15:45:11,352 - INFO - Tìm thấy PDF trong iframe: Khoa học Máy tính và thông tin chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/104.-khmttt-chuan-final-qd-3568-scan-final.pdf
+2025-05-03 15:45:11,352 - INFO - [1/5] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/102.-toan-hoc-tai-nang-final-qd-3566-scan.pdf
+2025-05-03 15:45:11,466 - INFO - [3/6] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/403-cong-nghe-sinh-hoc-chuan-k68-final-qd-3551.pdf
+2025-05-03 15:45:12,153 - INFO - [5/8] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/301-hoa-hoc---chuan-k67-qd-3534-scan.pdf
+2025-05-03 15:45:13,248 - INFO - [1/5] Đã tải xuống: Toán_học_tài_năng.pdf
+2025-05-03 15:45:14,254 - INFO - [2/5] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/101.-toan-hoc-chuan-final-qd-3565-scan.pdf
+2025-05-03 15:45:14,390 - INFO - [5/8] Đã tải xuống: Hóa_học_chuẩn_K67.pdf
+2025-05-03 15:45:15,333 - INFO - [2/5] Đã tải xuống: Toán_học_chuẩn.pdf
+2025-05-03 15:45:15,392 - INFO - [6/8] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/304-cong-nghe-ky-thuat-hoa-hoc-clc-k67-qd3538-scan.pdf
+2025-05-03 15:45:16,336 - INFO - [3/5] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/103.-toan-tin-chuan-final-qd-3567-scan.pdf
+2025-05-03 15:45:17,200 - INFO - [6/8] Đã tải xuống: Công_nghệ_kỹ_thuật_hóa_học_chất_lượng_cao.pdf
+2025-05-03 15:45:17,597 - INFO - [3/5] Đã tải xuống: Toán_tin_chuẩn.pdf
+2025-05-03 15:45:18,206 - INFO - [7/8] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/302-hoa-hoc-tien-tien-k67-qd3536-scan.pdf
+2025-05-03 15:45:18,601 - INFO - [4/5] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/105.-khoa-hoc-du-lieu-chuan-final-qd-3569-scan.pdf
+2025-05-03 15:45:19,163 - INFO - [7/8] Đã tải xuống: Hóa_học_tiên_tiến_K67.pdf
+2025-05-03 15:45:20,165 - INFO - [8/8] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/305-hoa-duoc-chat-luong-cao-k67-qd-3540-scan.pdf
+2025-05-03 15:45:20,750 - INFO - [3/6] Đã tải xuống: Công_nghệ_sinh_học_chuẩn_K68.pdf
+2025-05-03 15:45:21,756 - INFO - [4/6] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/403-cong-nghe-sinh-hoc-chat-luong-cao-k67-final-qd-3550.pdf
+2025-05-03 15:45:22,404 - INFO - [8/8] Đã tải xuống: Hóa_dược_chất_lượng_cao_K67.pdf
+2025-05-03 15:45:22,584 - INFO - [4/5] Đã tải xuống: Khoa_học_dữ_liệu_chuẩn.pdf
+2025-05-03 15:45:23,142 - INFO - [4/6] Đã tải xuống: Công_nghệ_sinh_học_chất_lượng_cao_K67.pdf
+2025-05-03 15:45:23,408 - INFO - Hoàn thành trang https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/305-hoa-duoc-chat-luong-cao-k67-qd-3540-scan.pdf! Đã tải 8/8 file PDF vào ../data/pdf
+2025-05-03 15:45:23,409 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/bac-dai-hoc/vat-ly.html
+2025-05-03 15:45:23,587 - INFO - [5/5] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/104.-khmttt-chuan-final-qd-3568-scan-final.pdf
+2025-05-03 15:45:23,742 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 15:45:23,742 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 15:45:23,742 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 15:45:23,743 - INFO - Tìm thấy PDF trong iframe: Vật lý học tài năng - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/203.-vat-ly-tn-final-qd-3561-scan.pdf
+2025-05-03 15:45:23,743 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 15:45:23,743 - INFO - Tìm thấy PDF trong iframe: Vật lý học quốc tế - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/202.-vat-ly-hoc-qt-final-qd-3560-scan.pdf
+2025-05-03 15:45:23,743 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 15:45:23,743 - INFO - Tìm thấy PDF trong iframe: Kĩ thuật điện tử và tin học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/206.-ktdtth-final-qd-3564-scan.pdf
+2025-05-03 15:45:23,743 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 15:45:23,743 - INFO - Tìm thấy PDF trong iframe: Vật lý học chuẩn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/201.-vat-ly-hoc-chuan-final-qd-3559-scan.pdf
+2025-05-03 15:45:23,743 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 15:45:23,743 - INFO - Tìm thấy PDF trong iframe: Công nghệ kỹ thuật hạt nhân - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/205.-cnkthn-final-qd-3563-scan.pdf
+2025-05-03 15:45:23,743 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 15:45:23,744 - INFO - Tìm thấy PDF trong iframe: Khoa học vật liệu - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf
+2025-05-03 15:45:23,744 - INFO - [1/6] File đã tồn tại: Vật_lý_học_tài_năng.pdf
+2025-05-03 15:45:23,744 - INFO - [2/6] File đã tồn tại: Vật_lý_học_quốc_tế.pdf
+2025-05-03 15:45:23,744 - INFO - [3/6] File đã tồn tại: Kĩ_thuật_điện_tử_và_tin_học.pdf
+2025-05-03 15:45:23,744 - INFO - [4/6] File đã tồn tại: Vật_lý_học_chuẩn.pdf
+2025-05-03 15:45:23,744 - INFO - [5/6] File đã tồn tại: Công_nghệ_kỹ_thuật_hạt_nhân.pdf
+2025-05-03 15:45:23,744 - INFO - [6/6] File đã tồn tại: Khoa_học_vật_liệu.pdf
+2025-05-03 15:45:23,744 - INFO - Hoàn thành trang https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/204.-khvl-final-qd-3562-scan.pdf! Đã tải 6/6 file PDF vào ../data/pdf
+2025-05-03 15:45:23,744 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/sau-dai-hoc/toan-co-tin-hoc.html
+2025-05-03 15:45:24,096 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 15:45:24,096 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 15:45:24,097 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/114.-ths-khoa-hoc-du-lieu-qd-4932.pdf
+2025-05-03 15:45:24,097 - INFO - Tìm thấy PDF trong iframe: Thạc sĩ Khoa học dữ liệu - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/114.-ths-khoa-hoc-du-lieu-qd-4932.pdf
+2025-05-03 15:45:24,097 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/116.-ths-co-so-toan-hoc-cho-tin-hoc-qd-4934.pdf
+2025-05-03 15:45:24,097 - INFO - Tìm thấy PDF trong iframe: Thạc sĩ Cơ sở toán học cho tin học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/116.-ths-co-so-toan-hoc-cho-tin-hoc-qd-4934.pdf
+2025-05-03 15:45:24,097 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/123.-ts-dai-so-va-ly-thuyet-so-qd-4937.pdf
+2025-05-03 15:45:24,098 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Đại số và lý thuyết số - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/123.-ts-dai-so-va-ly-thuyet-so-qd-4937.pdf
+2025-05-03 15:45:24,098 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/113.-ths-toan-ung-dung-qd-4931.pdf
+2025-05-03 15:45:24,098 - INFO - Tìm thấy PDF trong iframe: Thạc sĩ Toán ứng dụng - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/113.-ths-toan-ung-dung-qd-4931.pdf
+2025-05-03 15:45:24,098 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/121.-ts-toan-giai-tich-qd-4935.pdf
+2025-05-03 15:45:24,098 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Toán giải tích - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/121.-ts-toan-giai-tich-qd-4935.pdf
+2025-05-03 15:45:24,098 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/125.-ts-ly-thuyet-xac-suat-va-thong-ke-toan-hoc-qd-4939.pdf
+2025-05-03 15:45:24,098 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Lý thuyết xác suất và thống kê toán học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/125.-ts-ly-thuyet-xac-suat-va-thong-ke-toan-hoc-qd-4939.pdf
+2025-05-03 15:45:24,098 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/112.-ths-phuong-phap-toan-so-cap-qd-4930.pdf
+2025-05-03 15:45:24,098 - INFO - Tìm thấy PDF trong iframe: Thạc sĩ Phương pháp toán sơ cấp - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/112.-ths-phuong-phap-toan-so-cap-qd-4930.pdf
+2025-05-03 15:45:24,098 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/127.-ts-co-hoc-qd-4941.pdf
+2025-05-03 15:45:24,098 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Cơ học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/127.-ts-co-hoc-qd-4941.pdf
+2025-05-03 15:45:24,098 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/126.-ts-co-so-toan-hoc-cho-tin-hoc-qd-4940.pdf
+2025-05-03 15:45:24,098 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Cơ sở toán học cho tin học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/126.-ts-co-so-toan-hoc-cho-tin-hoc-qd-4940.pdf
+2025-05-03 15:45:24,098 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/124.-ts-toan-ung-dung-qd-4938.pdf
+2025-05-03 15:45:24,098 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Toán ứng dụng - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/124.-ts-toan-ung-dung-qd-4938.pdf
+2025-05-03 15:45:24,098 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/122.-ts-phuong-trinh-vi-phan-va-tich-phan-qd-4936.pdf
+2025-05-03 15:45:24,098 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Phương trình vi phân và tích phân - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/122.-ts-phuong-trinh-vi-phan-va-tich-phan-qd-4936.pdf
+2025-05-03 15:45:24,098 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/115.-ths-co-hoc-qd-4933.pdf
+2025-05-03 15:45:24,099 - INFO - Tìm thấy PDF trong iframe: Thạc sĩ Cơ học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/115.-ths-co-hoc-qd-4933.pdf
+2025-05-03 15:45:24,099 - INFO - [1/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/114.-ths-khoa-hoc-du-lieu-qd-4932.pdf
+2025-05-03 15:45:24,148 - INFO - [5/6] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/402-sinh-hoc-tai-nang-final-qd-3549.pdf
+2025-05-03 15:45:24,493 - INFO - [1/12] Đã tải xuống: Thạc_sĩ_Khoa_học_dữ_liệu.pdf
+2025-05-03 15:45:24,719 - INFO - [5/5] Đã tải xuống: Khoa_học_Máy_tính_và_thông_tin_chuẩn.pdf
+2025-05-03 15:45:25,499 - INFO - [2/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/116.-ths-co-so-toan-hoc-cho-tin-hoc-qd-4934.pdf
+2025-05-03 15:45:25,724 - INFO - Hoàn thành trang https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/104.-khmttt-chuan-final-qd-3568-scan-final.pdf! Đã tải 5/5 file PDF vào ../data/pdf
+2025-05-03 15:45:25,733 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/sau-dai-hoc/vat-ly-va-cong-nghe.html
+2025-05-03 15:45:25,893 - INFO - [2/12] Đã tải xuống: Thạc_sĩ_Cơ_sở_toán_học_cho_tin_học.pdf
+2025-05-03 15:45:25,896 - INFO - [5/6] Đã tải xuống: Sinh_học_tài_năng.pdf
+2025-05-03 15:45:26,106 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 15:45:26,106 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 15:45:26,107 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/211.-ths-vat-ly-qd-4942.pdf
+2025-05-03 15:45:26,107 - INFO - Tìm thấy PDF trong iframe: Thạc sĩ Vật lý - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/211.-ths-vat-ly-qd-4942.pdf
+2025-05-03 15:45:26,107 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/225.-ts-quang-hoc-qd-4947.pdf
+2025-05-03 15:45:26,107 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Quang học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/225.-ts-quang-hoc-qd-4947.pdf
+2025-05-03 15:45:26,107 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/226.-ts-vat-ly-dia-cau-qd-4948.pdf
+2025-05-03 15:45:26,107 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Vật lý địa cầu - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/226.-ts-vat-ly-dia-cau-qd-4948.pdf
+2025-05-03 15:45:26,107 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/222.-ts-vat-ly-chat-ran-qd-4944.pdf
+2025-05-03 15:45:26,107 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Vật lý chất rắn - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/222.-ts-vat-ly-chat-ran-qd-4944.pdf
+2025-05-03 15:45:26,107 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/224.-ts-vat-ly-nguyen-tu-va-hat-nhan-qd-4946.pdf
+2025-05-03 15:45:26,107 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Vật lý nguyên tử và hạt nhân - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/224.-ts-vat-ly-nguyen-tu-va-hat-nhan-qd-4946.pdf
+2025-05-03 15:45:26,108 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/221.-ts-vat-ly-ly-thuyet-va-vlt-qd-4943.pdf
+2025-05-03 15:45:26,108 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Vật lý lý thuyết và vật lý toán - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/221.-ts-vat-ly-ly-thuyet-va-vlt-qd-4943.pdf
+2025-05-03 15:45:26,108 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/223.-ts-vo-tuyen-va-dien-tu-qd-4945.pdf
+2025-05-03 15:45:26,108 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Vật lý vô tuyến và điện tử - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/223.-ts-vo-tuyen-va-dien-tu-qd-4945.pdf
+2025-05-03 15:45:26,108 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/227.-ts-vat-ly-nhiet-qd-4949.pdf
+2025-05-03 15:45:26,108 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Vật lý nhiệt - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/227.-ts-vat-ly-nhiet-qd-4949.pdf
+2025-05-03 15:45:26,108 - INFO - [1/8] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/211.-ths-vat-ly-qd-4942.pdf
+2025-05-03 15:45:26,614 - INFO - [1/8] Đã tải xuống: Thạc_sĩ_Vật_lý.pdf
+2025-05-03 15:45:26,895 - INFO - [3/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/123.-ts-dai-so-va-ly-thuyet-so-qd-4937.pdf
+2025-05-03 15:45:26,902 - INFO - [6/6] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/404-sinh-duoc-hoc-chuan-final-qd-3552.pdf
+2025-05-03 15:45:27,390 - INFO - [3/12] Đã tải xuống: Tiến_sĩ_Đại_số_và_lý_thuyết_số.pdf
+2025-05-03 15:45:27,618 - INFO - [2/8] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/225.-ts-quang-hoc-qd-4947.pdf
+2025-05-03 15:45:28,294 - INFO - [2/8] Đã tải xuống: Tiến_sĩ_Quang_học.pdf
+2025-05-03 15:45:28,297 - INFO - [6/6] Đã tải xuống: Sinh_dược_học_chuẩn.pdf
+2025-05-03 15:45:28,396 - INFO - [4/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/113.-ths-toan-ung-dung-qd-4931.pdf
+2025-05-03 15:45:28,773 - INFO - [4/12] Đã tải xuống: Thạc_sĩ_Toán_ứng_dụng.pdf
+2025-05-03 15:45:29,298 - INFO - Hoàn thành trang https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/404-sinh-duoc-hoc-chuan-final-qd-3552.pdf! Đã tải 6/6 file PDF vào ../data/pdf
+2025-05-03 15:45:29,306 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/sau-dai-hoc/hoa-hoc-va-cong-nghe.html
+2025-05-03 15:45:29,306 - INFO - [3/8] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/226.-ts-vat-ly-dia-cau-qd-4948.pdf
+2025-05-03 15:45:29,693 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 15:45:29,693 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 15:45:29,693 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/312.-ths-ky-thuat-hoa-hoc-qd-3571.pdf
+2025-05-03 15:45:29,694 - INFO - Tìm thấy PDF trong iframe: Thạc sĩ Kỹ thuật hóa học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/312.-ths-ky-thuat-hoa-hoc-qd-3571.pdf
+2025-05-03 15:45:29,694 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/311.-ths-hoa-hoc-qd-3570.pdf
+2025-05-03 15:45:29,694 - INFO - Tìm thấy PDF trong iframe: Thạc sĩ Hóa học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/311.-ths-hoa-hoc-qd-3570.pdf
+2025-05-03 15:45:29,694 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/322.-ts-hoa-huu-co-qd-4915.pdf
+2025-05-03 15:45:29,694 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Hóa hữu cơ - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/322.-ts-hoa-huu-co-qd-4915.pdf
+2025-05-03 15:45:29,694 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/326.-ts-ky-thuat-hoa-dau-va-loc-dau-qd-4919.pdf
+2025-05-03 15:45:29,694 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Kỹ thuật hóa dầu và lọc dầu - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/326.-ts-ky-thuat-hoa-dau-va-loc-dau-qd-4919.pdf
+2025-05-03 15:45:29,694 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/324.-ts-hoa-ly-thuyet-va-hoa-ly-qd-4917.pdf
+2025-05-03 15:45:29,694 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Hóa lý thuyết và hóa lý - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/324.-ts-hoa-ly-thuyet-va-hoa-ly-qd-4917.pdf
+2025-05-03 15:45:29,694 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/325.-ts-hoa-moi-truong-qd-4918.pdf
+2025-05-03 15:45:29,694 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Hóa môi trường - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/325.-ts-hoa-moi-truong-qd-4918.pdf
+2025-05-03 15:45:29,694 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/323.-ts-hoa-phan-tich-qd-4916.pdf
+2025-05-03 15:45:29,694 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Hóa phân tích - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/323.-ts-hoa-phan-tich-qd-4916.pdf
+2025-05-03 15:45:29,694 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/321.-ts-hoa-vo-co-qd-4914.pdf
+2025-05-03 15:45:29,695 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Hóa vô cơ - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/321.-ts-hoa-vo-co-qd-4914.pdf
+2025-05-03 15:45:29,695 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/313.-ths-hoa-phan-tich-qd-3572.pdf
+2025-05-03 15:45:29,695 - INFO - Tìm thấy PDF trong iframe: Thạc sĩ Hóa phân tích - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/313.-ths-hoa-phan-tich-qd-3572.pdf
+2025-05-03 15:45:29,695 - INFO - [1/9] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/312.-ths-ky-thuat-hoa-hoc-qd-3571.pdf
+2025-05-03 15:45:29,764 - INFO - [3/8] Đã tải xuống: Tiến_sĩ_Vật_lý_địa_cầu.pdf
+2025-05-03 15:45:29,779 - INFO - [5/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/121.-ts-toan-giai-tich-qd-4935.pdf
+2025-05-03 15:45:30,087 - INFO - [1/9] Đã tải xuống: Thạc_sĩ_Kỹ_thuật_hóa_học.pdf
+2025-05-03 15:45:30,165 - INFO - [5/12] Đã tải xuống: Tiến_sĩ_Toán_giải_tích.pdf
+2025-05-03 15:45:30,769 - INFO - [4/8] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/222.-ts-vat-ly-chat-ran-qd-4944.pdf
+2025-05-03 15:45:31,094 - INFO - [2/9] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/311.-ths-hoa-hoc-qd-3570.pdf
+2025-05-03 15:45:31,170 - INFO - [6/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/125.-ts-ly-thuyet-xac-suat-va-thong-ke-toan-hoc-qd-4939.pdf
+2025-05-03 15:45:31,195 - INFO - [4/8] Đã tải xuống: Tiến_sĩ_Vật_lý_chất_rắn.pdf
+2025-05-03 15:45:31,590 - INFO - [6/12] Đã tải xuống: Tiến_sĩ_Lý_thuyết_xác_suất_và_thống_kê_toán_học.pdf
+2025-05-03 15:45:31,739 - INFO - [2/9] Đã tải xuống: Thạc_sĩ_Hóa_học.pdf
+2025-05-03 15:45:32,201 - INFO - [5/8] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/224.-ts-vat-ly-nguyen-tu-va-hat-nhan-qd-4946.pdf
+2025-05-03 15:45:32,595 - INFO - [7/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/112.-ths-phuong-phap-toan-so-cap-qd-4930.pdf
+2025-05-03 15:45:32,720 - INFO - [5/8] Đã tải xuống: Tiến_sĩ_Vật_lý_nguyên_tử_và_hạt_nhân.pdf
+2025-05-03 15:45:32,741 - INFO - [3/9] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/322.-ts-hoa-huu-co-qd-4915.pdf
+2025-05-03 15:45:32,989 - INFO - [7/12] Đã tải xuống: Thạc_sĩ_Phương_pháp_toán_sơ_cấp.pdf
+2025-05-03 15:45:33,134 - INFO - [3/9] Đã tải xuống: Tiến_sĩ_Hóa_hữu_cơ.pdf
+2025-05-03 15:45:33,723 - INFO - [6/8] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/221.-ts-vat-ly-ly-thuyet-va-vlt-qd-4943.pdf
+2025-05-03 15:45:33,995 - INFO - [8/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/127.-ts-co-hoc-qd-4941.pdf
+2025-05-03 15:45:34,139 - INFO - [4/9] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/326.-ts-ky-thuat-hoa-dau-va-loc-dau-qd-4919.pdf
+2025-05-03 15:45:34,586 - INFO - [4/9] Đã tải xuống: Tiến_sĩ_Kỹ_thuật_hóa_dầu_và_lọc_dầu.pdf
+2025-05-03 15:45:34,641 - INFO - [8/12] Đã tải xuống: Tiến_sĩ_Cơ_học.pdf
+2025-05-03 15:45:35,588 - INFO - [5/9] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/324.-ts-hoa-ly-thuyet-va-hoa-ly-qd-4917.pdf
+2025-05-03 15:45:35,637 - INFO - [6/8] Đã tải xuống: Tiến_sĩ_Vật_lý_lý_thuyết_và_vật_lý_toán.pdf
+2025-05-03 15:45:35,645 - INFO - [9/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/126.-ts-co-so-toan-hoc-cho-tin-hoc-qd-4940.pdf
+2025-05-03 15:45:36,093 - INFO - [5/9] Đã tải xuống: Tiến_sĩ_Hóa_lý_thuyết_và_hóa_lý.pdf
+2025-05-03 15:45:36,187 - INFO - [9/12] Đã tải xuống: Tiến_sĩ_Cơ_sở_toán_học_cho_tin_học.pdf
+2025-05-03 15:45:36,642 - INFO - [7/8] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/223.-ts-vo-tuyen-va-dien-tu-qd-4945.pdf
+2025-05-03 15:45:37,098 - INFO - [7/8] Đã tải xuống: Tiến_sĩ_Vật_lý_vô_tuyến_và_điện_tử.pdf
+2025-05-03 15:45:37,098 - INFO - [6/9] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/325.-ts-hoa-moi-truong-qd-4918.pdf
+2025-05-03 15:45:37,194 - INFO - [10/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/124.-ts-toan-ung-dung-qd-4938.pdf
+2025-05-03 15:45:37,682 - INFO - [6/9] Đã tải xuống: Tiến_sĩ_Hóa_môi_trường.pdf
+2025-05-03 15:45:37,816 - INFO - [10/12] Đã tải xuống: Tiến_sĩ_Toán_ứng_dụng.pdf
+2025-05-03 15:45:38,103 - INFO - [8/8] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/227.-ts-vat-ly-nhiet-qd-4949.pdf
+2025-05-03 15:45:38,534 - INFO - [8/8] Đã tải xuống: Tiến_sĩ_Vật_lý_nhiệt.pdf
+2025-05-03 15:45:38,689 - INFO - [7/9] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/323.-ts-hoa-phan-tich-qd-4916.pdf
+2025-05-03 15:45:38,820 - INFO - [11/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/122.-ts-phuong-trinh-vi-phan-va-tich-phan-qd-4936.pdf
+2025-05-03 15:45:39,095 - INFO - [7/9] Đã tải xuống: Tiến_sĩ_Hóa_phân_tích.pdf
+2025-05-03 15:45:39,220 - INFO - [11/12] Đã tải xuống: Tiến_sĩ_Phương_trình_vi_phân_và_tích_phân.pdf
+2025-05-03 15:45:39,540 - INFO - Hoàn thành trang https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/227.-ts-vat-ly-nhiet-qd-4949.pdf! Đã tải 8/8 file PDF vào ../data/pdf
+2025-05-03 15:45:39,549 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/sau-dai-hoc/sinh-hoc-va-cong-nghe.html
+2025-05-03 15:45:39,926 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 15:45:39,927 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 15:45:39,927 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/427.-ts-hoa-sinh-hoc-qd-4906.pdf
+2025-05-03 15:45:39,927 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Hóa sinh học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/427.-ts-hoa-sinh-hoc-qd-4906.pdf
+2025-05-03 15:45:39,927 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/428.-ts-di-truyen-hoc-qd-4907.pdf
+2025-05-03 15:45:39,927 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Di truyền học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/428.-ts-di-truyen-hoc-qd-4907.pdf
+2025-05-03 15:45:39,927 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/425.-ts-vi-sinh-vat-hoc-qd-4904.pdf
+2025-05-03 15:45:39,927 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Vi sinh vật học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/425.-ts-vi-sinh-vat-hoc-qd-4904.pdf
+2025-05-03 15:45:39,927 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/423.-ts-con-trung-hoc-qd-4902.pdf
+2025-05-03 15:45:39,927 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Côn trùng học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/423.-ts-con-trung-hoc-qd-4902.pdf
+2025-05-03 15:45:39,927 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/422.-ts-sinh-ly-hoc-nguoi-va-dong-vat-qd-4901.pdf
+2025-05-03 15:45:39,927 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Sinh lý học người và động vật - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/422.-ts-sinh-ly-hoc-nguoi-va-dong-vat-qd-4901.pdf
+2025-05-03 15:45:39,927 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/412.-ths-cong-nghe-sinh-hoc-qd-4951.pdf
+2025-05-03 15:45:39,928 - INFO - Tìm thấy PDF trong iframe: Thạc sĩ Công nghệ Sinh học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/412.-ths-cong-nghe-sinh-hoc-qd-4951.pdf
+2025-05-03 15:45:39,928 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/411.-ths-sinh-hoc-qd-4950.pdf
+2025-05-03 15:45:39,928 - INFO - Tìm thấy PDF trong iframe: Thạc sĩ Sinh học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/411.-ths-sinh-hoc-qd-4950.pdf
+2025-05-03 15:45:39,928 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/421.-ts-dong-vat-hoc-qd-4900.pdf
+2025-05-03 15:45:39,928 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Động vật học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/421.-ts-dong-vat-hoc-qd-4900.pdf
+2025-05-03 15:45:39,928 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/424.-ts-sinh-ly-hoc-thuc-vat-qd-4903.pdf
+2025-05-03 15:45:39,928 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Sinh lý học thực vật - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/424.-ts-sinh-ly-hoc-thuc-vat-qd-4903.pdf
+2025-05-03 15:45:39,928 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/414.-ths-di-truyen-hoc-qd-4953.pdf
+2025-05-03 15:45:39,928 - INFO - Tìm thấy PDF trong iframe: Thạc sĩ Di truyền học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/414.-ths-di-truyen-hoc-qd-4953.pdf
+2025-05-03 15:45:39,928 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/426.-ts-thuc-vat-hoc-qd-4905.pdf
+2025-05-03 15:45:39,928 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Thực vật học - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/426.-ts-thuc-vat-hoc-qd-4905.pdf
+2025-05-03 15:45:39,928 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/413.-ths-sinh-hoc-thuc-nghiem-qd-4952.pdf
+2025-05-03 15:45:39,928 - INFO - Tìm thấy PDF trong iframe: Thạc sĩ Sinh học thực nghiệm - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/413.-ths-sinh-hoc-thuc-nghiem-qd-4952.pdf
+2025-05-03 15:45:39,928 - INFO - [1/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/427.-ts-hoa-sinh-hoc-qd-4906.pdf
+2025-05-03 15:45:40,101 - INFO - [8/9] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/321.-ts-hoa-vo-co-qd-4914.pdf
+2025-05-03 15:45:40,222 - INFO - [12/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/115.-ths-co-hoc-qd-4933.pdf
+2025-05-03 15:45:40,324 - INFO - [1/12] Đã tải xuống: Tiến_sĩ_Hóa_sinh_học.pdf
+2025-05-03 15:45:40,621 - INFO - [8/9] Đã tải xuống: Tiến_sĩ_Hóa_vô_cơ.pdf
+2025-05-03 15:45:40,707 - INFO - [12/12] Đã tải xuống: Thạc_sĩ_Cơ_học.pdf
+2025-05-03 15:45:41,327 - INFO - [2/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/428.-ts-di-truyen-hoc-qd-4907.pdf
+2025-05-03 15:45:41,627 - INFO - [9/9] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/313.-ths-hoa-phan-tich-qd-3572.pdf
+2025-05-03 15:45:41,712 - INFO - Hoàn thành trang https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/115.-ths-co-hoc-qd-4933.pdf! Đã tải 12/12 file PDF vào ../data/pdf
+2025-05-03 15:45:41,715 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/dao-tao/sau-dai-hoc/khoa-hoc-trai-dat-va-tai-nguyen-moi-truong.html
+2025-05-03 15:45:41,809 - INFO - [2/12] Đã tải xuống: Tiến_sĩ_Di_truyền_học.pdf
+2025-05-03 15:45:42,035 - INFO - [9/9] Đã tải xuống: Thạc_sĩ_Hóa_phân_tích.pdf
+2025-05-03 15:45:42,089 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 15:45:42,089 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 15:45:42,090 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/823.-ts-khoa-hoc-moi-truong-qd-3581.pdf
+2025-05-03 15:45:42,090 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Khoa học môi trường - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/823.-ts-khoa-hoc-moi-truong-qd-3581.pdf
+2025-05-03 15:45:42,090 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/822.-ts-mtdn-qd-3582.pdf
+2025-05-03 15:45:42,090 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Môi trường đát và nước - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/822.-ts-mtdn-qd-3582.pdf
+2025-05-03 15:45:42,090 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/821.-ts-ky-thuat-moi-truong-qd-3583.pdf
+2025-05-03 15:45:42,090 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Kỹ thuật môi trường - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/821.-ts-ky-thuat-moi-truong-qd-3583.pdf
+2025-05-03 15:45:42,090 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/814.-ths-mtptbv-ud-qd-3580.pdf
+2025-05-03 15:45:42,090 - INFO - Tìm thấy PDF trong iframe: Thạc sĩ Môi trường và phát triển bền vững (Ứng dụng) - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/814.-ths-mtptbv-ud-qd-3580.pdf
+2025-05-03 15:45:42,090 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/813.-ths-mtptbv-nc-qd-3579.pdf
+2025-05-03 15:45:42,091 - INFO - Tìm thấy PDF trong iframe: Thạc sĩ Môi trường và phát triển bền vững (Nghiên cứu) - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/813.-ths-mtptbv-nc-qd-3579.pdf
+2025-05-03 15:45:42,091 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/812.-ths-ky-thuat-moi-truong-qd-3578-1.pdf
+2025-05-03 15:45:42,091 - INFO - Tìm thấy PDF trong iframe: Thạc sĩ kỹ thuật môi trường - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/812.-ths-ky-thuat-moi-truong-qd-3578-1.pdf
+2025-05-03 15:45:42,091 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/511.-ths-dia-ly-qd-4920.pdf
+2025-05-03 15:45:42,091 - INFO - Tìm thấy PDF trong iframe: Thạc sĩ Địa lý - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/511.-ths-dia-ly-qd-4920.pdf
+2025-05-03 15:45:42,091 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/512.-ths-ban-do-vien-tham-va-he-thong-tin-dia-ly-qd-4921.pdf
+2025-05-03 15:45:42,091 - INFO - Tìm thấy PDF trong iframe: Thạc sĩ Bản đồ, viễn thám và hệ thông tin địa lý - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/512.-ths-ban-do-vien-tham-va-he-thong-tin-dia-ly-qd-4921.pdf
+2025-05-03 15:45:42,091 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/514.-ths-quan-ly-dat-dai-dinh-huong-nghien-cuu-qd-4923.pdf
+2025-05-03 15:45:42,091 - INFO - Tìm thấy PDF trong iframe: Thạc sĩ Quản lý đất đai (định hướng nghiên cứu) - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/514.-ths-quan-ly-dat-dai-dinh-huong-nghien-cuu-qd-4923.pdf
+2025-05-03 15:45:42,091 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/513.-ths-quan-ly-tai-nguyen-va-moi-truong-qd-4922.pdf
+2025-05-03 15:45:42,091 - INFO - Tìm thấy PDF trong iframe: Thạc sĩ Quản lý tài nguyên và môi trường - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/513.-ths-quan-ly-tai-nguyen-va-moi-truong-qd-4922.pdf
+2025-05-03 15:45:42,091 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/515.-ths-quan-ly-dat-dai-dinh-huong-ung-dung-qd-4924.pdf
+2025-05-03 15:45:42,091 - INFO - Tìm thấy PDF trong iframe: Thạc sĩ Quản lý đất đai (định hướng ứng dụng) - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/515.-ths-quan-ly-dat-dai-dinh-huong-ung-dung-qd-4924.pdf
+2025-05-03 15:45:42,091 - INFO - Tìm thấy iframe với src: /DATA/IMAGES/2024/06/521.-ts-dia-ly-qd-4925.pdf
+2025-05-03 15:45:42,091 - INFO - Tìm thấy PDF trong iframe: Tiến sĩ Địa lý - https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/521.-ts-dia-ly-qd-4925.pdf
+2025-05-03 15:45:42,092 - INFO - [1/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/823.-ts-khoa-hoc-moi-truong-qd-3581.pdf
+2025-05-03 15:45:42,564 - INFO - [1/12] Đã tải xuống: Tiến_sĩ_Khoa_học_môi_trường.pdf
+2025-05-03 15:45:42,813 - INFO - [3/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/425.-ts-vi-sinh-vat-hoc-qd-4904.pdf
+2025-05-03 15:45:43,039 - INFO - Hoàn thành trang https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/313.-ths-hoa-phan-tich-qd-3572.pdf! Đã tải 9/9 file PDF vào ../data/pdf
+2025-05-03 15:45:43,243 - INFO - [3/12] Đã tải xuống: Tiến_sĩ_Vi_sinh_vật_học.pdf
+2025-05-03 15:45:43,571 - INFO - [2/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/822.-ts-mtdn-qd-3582.pdf
+2025-05-03 15:45:44,009 - INFO - [2/12] Đã tải xuống: Tiến_sĩ_Môi_trường_đát_và_nước.pdf
+2025-05-03 15:45:44,246 - INFO - [4/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/423.-ts-con-trung-hoc-qd-4902.pdf
+2025-05-03 15:45:44,706 - INFO - [4/12] Đã tải xuống: Tiến_sĩ_Côn_trùng_học.pdf
+2025-05-03 15:45:45,013 - INFO - [3/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/821.-ts-ky-thuat-moi-truong-qd-3583.pdf
+2025-05-03 15:45:45,472 - INFO - [3/12] Đã tải xuống: Tiến_sĩ_Kỹ_thuật_môi_trường.pdf
+2025-05-03 15:45:45,712 - INFO - [5/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/422.-ts-sinh-ly-hoc-nguoi-va-dong-vat-qd-4901.pdf
+2025-05-03 15:45:46,336 - INFO - [5/12] Đã tải xuống: Tiến_sĩ_Sinh_lý_học_người_và_động_vật.pdf
+2025-05-03 15:45:46,476 - INFO - [4/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/814.-ths-mtptbv-ud-qd-3580.pdf
+2025-05-03 15:45:47,037 - INFO - [4/12] Đã tải xuống: Thạc_sĩ_Môi_trường_và_phát_triển_bền_vững_(Ứng_dụng).pdf
+2025-05-03 15:45:47,343 - INFO - [6/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/412.-ths-cong-nghe-sinh-hoc-qd-4951.pdf
+2025-05-03 15:45:47,785 - INFO - [6/12] Đã tải xuống: Thạc_sĩ_Công_nghệ_Sinh_học.pdf
+2025-05-03 15:45:48,040 - INFO - [5/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/813.-ths-mtptbv-nc-qd-3579.pdf
+2025-05-03 15:45:48,442 - INFO - [5/12] Đã tải xuống: Thạc_sĩ_Môi_trường_và_phát_triển_bền_vững_(Nghiên_cứu).pdf
+2025-05-03 15:45:48,787 - INFO - [7/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/411.-ths-sinh-hoc-qd-4950.pdf
+2025-05-03 15:45:49,231 - INFO - [7/12] Đã tải xuống: Thạc_sĩ_Sinh_học.pdf
+2025-05-03 15:45:49,446 - INFO - [6/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/812.-ths-ky-thuat-moi-truong-qd-3578-1.pdf
+2025-05-03 15:45:49,839 - INFO - [6/12] Đã tải xuống: Thạc_sĩ_kỹ_thuật_môi_trường.pdf
+2025-05-03 15:45:50,237 - INFO - [8/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/421.-ts-dong-vat-hoc-qd-4900.pdf
+2025-05-03 15:45:50,696 - INFO - [8/12] Đã tải xuống: Tiến_sĩ_Động_vật_học.pdf
+2025-05-03 15:45:50,844 - INFO - [7/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/511.-ths-dia-ly-qd-4920.pdf
+2025-05-03 15:45:51,238 - INFO - [7/12] Đã tải xuống: Thạc_sĩ_Địa_lý.pdf
+2025-05-03 15:45:51,700 - INFO - [9/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/424.-ts-sinh-ly-hoc-thuc-vat-qd-4903.pdf
+2025-05-03 15:45:52,091 - INFO - [9/12] Đã tải xuống: Tiến_sĩ_Sinh_lý_học_thực_vật.pdf
+2025-05-03 15:45:52,239 - INFO - [8/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/512.-ths-ban-do-vien-tham-va-he-thong-tin-dia-ly-qd-4921.pdf
+2025-05-03 15:45:52,614 - INFO - [8/12] Đã tải xuống: Thạc_sĩ_Bản_đồ,_viễn_thám_và_hệ_thông_tin_địa_lý.pdf
+2025-05-03 15:45:53,096 - INFO - [10/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/414.-ths-di-truyen-hoc-qd-4953.pdf
+2025-05-03 15:45:53,490 - INFO - [10/12] Đã tải xuống: Thạc_sĩ_Di_truyền_học.pdf
+2025-05-03 15:45:53,617 - INFO - [9/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/514.-ths-quan-ly-dat-dai-dinh-huong-nghien-cuu-qd-4923.pdf
+2025-05-03 15:45:54,164 - INFO - [9/12] Đã tải xuống: Thạc_sĩ_Quản_lý_đất_đai_(định_hướng_nghiên_cứu).pdf
+2025-05-03 15:45:54,492 - INFO - [11/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/426.-ts-thuc-vat-hoc-qd-4905.pdf
+2025-05-03 15:45:54,945 - INFO - [11/12] Đã tải xuống: Tiến_sĩ_Thực_vật_học.pdf
+2025-05-03 15:45:55,170 - INFO - [10/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/513.-ths-quan-ly-tai-nguyen-va-moi-truong-qd-4922.pdf
+2025-05-03 15:45:55,613 - INFO - [10/12] Đã tải xuống: Thạc_sĩ_Quản_lý_tài_nguyên_và_môi_trường.pdf
+2025-05-03 15:45:55,950 - INFO - [12/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/413.-ths-sinh-hoc-thuc-nghiem-qd-4952.pdf
+2025-05-03 15:45:56,392 - INFO - [12/12] Đã tải xuống: Thạc_sĩ_Sinh_học_thực_nghiệm.pdf
+2025-05-03 15:45:56,618 - INFO - [11/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/515.-ths-quan-ly-dat-dai-dinh-huong-ung-dung-qd-4924.pdf
+2025-05-03 15:45:57,091 - INFO - [11/12] Đã tải xuống: Thạc_sĩ_Quản_lý_đất_đai_(định_hướng_ứng_dụng).pdf
+2025-05-03 15:45:57,393 - INFO - Hoàn thành trang https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/413.-ths-sinh-hoc-thuc-nghiem-qd-4952.pdf! Đã tải 12/12 file PDF vào ../data/pdf
+2025-05-03 15:45:58,095 - INFO - [12/12] Đang tải https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/521.-ts-dia-ly-qd-4925.pdf
+2025-05-03 15:45:58,633 - INFO - [12/12] Đã tải xuống: Tiến_sĩ_Địa_lý.pdf
+2025-05-03 15:45:59,635 - INFO - Hoàn thành trang https://hus.vnu.edu.vn/DATA/IMAGES/2024/06/521.-ts-dia-ly-qd-4925.pdf! Đã tải 12/12 file PDF vào ../data/pdf
+2025-05-03 15:45:59,642 - INFO - Tổng cộng đã tải xuống 97 file PDF từ 14 trang web
+2025-05-03 15:48:35,403 - INFO - Đang tải trang web: https://hus.vnu.edu.vn/tai-lieu-bieu-mau/quy-dinh-quy-che/can-bo.html
+2025-05-03 15:48:35,726 - INFO - Đã lưu HTML vào debug_page.html để kiểm tra
+2025-05-03 15:48:35,726 - INFO - Tìm kiếm PDF trong thẻ iframe...
+2025-05-03 15:48:35,728 - INFO - Hoàn thành trang https://hus.vnu.edu.vn/tai-lieu-bieu-mau/quy-dinh-quy-che/can-bo.html! Đã tải 0/0 file PDF vào ../data/pdf
+2025-05-03 15:48:35,728 - INFO - Tổng cộng đã tải xuống 0 file PDF từ 1 trang web
